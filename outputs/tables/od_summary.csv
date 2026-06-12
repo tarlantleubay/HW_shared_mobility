@@ -1,0 +1,11 @@
+﻿,Lime,Voi,Bird
+Usable OD trips,1401804,205731,810607
+Spatial-join retention (%),99.78,99.66,96.66
+Zones with zero origins,6,15,11
+Zones with zero destinations,9,13,8
+AM peak share (%),9.92,11.5,9.16
+Off-peak share (%),34.12,37.29,31.25
+PM peak share (%),20.53,18.36,20.65
+Night share (%),35.43,32.85,38.94
+Intra-zonal share (%),7.44,11.2,14.72
+Top OD pair,"04 → 01 (7,236)","16, intra (2,111)","57, intra (4,344)"

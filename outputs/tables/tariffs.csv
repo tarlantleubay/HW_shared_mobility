@@ -1,0 +1,9 @@
+﻿operator,plan_type,unlock_fee_eur,per_minute_eur,deposit_eur,subscription_name,subscription_price_eur,subscription_minutes_included,source_url,source_date,notes
+Lime,PAYG,1.0,0.28,0.0,,,,"Lime app, Torino, in-app rate screen",2026-06-06,Verified in-app. Historical secondary sources reported 0.19/min through early 2025; current 0.28/min reflects Europe-wide tariff increases late 2024–2025.
+Lime,LimePass bundle,0.0,,0.0,LimePass 30min,3.99,30.0,"Lime app, Plans & pricing screen",2026-06-06,"Valid 1 day. Effective rate 0.133/min, zero unlock."
+Lime,LimePass bundle,0.0,,0.0,LimePass 60min,5.99,60.0,"Lime app, Plans & pricing screen",2026-06-06,"Valid 3 days. Effective rate 0.100/min, zero unlock."
+Lime,LimePass bundle,0.0,,0.0,LimePass 120min,11.99,120.0,"Lime app, Plans & pricing screen",2026-06-06,"Valid 7 days. Effective rate 0.100/min, zero unlock."
+Lime,LimePass bundle,0.0,,0.0,LimePass 300min,29.99,300.0,"Lime app, Plans & pricing screen",2026-06-06,"Valid 30 days. Effective rate 0.100/min, zero unlock."
+Lime,LimePrime subscription,0.0,,0.0,LimePrime,2.99,,"Lime app, Plans & pricing screen",2026-06-06,"Monthly. Flat €1.00 rides up to 5 min, €1.80 rides 5–20 min, free unlocks. Italy only."
+Voi,PAYG,1.0,0.28,0.0,,,,Imputed from Lime/Bird verified rates,2026-06-06,Per-minute rate imputed. Voi no longer publishes per-city tariffs; in-app verification not possible due to apparent service gap during check. Voi Pass exists per official communications but prices not publicly documented for Torino.
+Bird,PAYG,1.0,0.28,0.0,,,,"Bird app, Torino, in-app rate screen",2026-06-06,"Verified in-app. Bird Global Chapter 11 December 2023, relaunched under Third Lane Mobility 2024; Torino operations continuous per GTT partnership 2024–2025. No public Italian subscription product."

@@ -1,0 +1,11 @@
+pandas==3.0.3
+geopandas==1.1.3
+shapely==2.1.2
+pyproj==3.7.2
+pyarrow==24.0.0
+matplotlib
+seaborn
+contextily
+openpyxl
+folium
+jupyter

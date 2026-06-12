@@ -1,0 +1,10 @@
+﻿,Lime,Voi,Bird
+Retained gaps (1 min – 24 h),1258225.0,131332.0,651842.0
+Median parking duration (h),2.57,4.71,3.62
+IQR low (h),0.81,1.22,1.07
+IQR high (h),7.39,11.58,10.18
+Zone-mean min (h),3.71,4.62,4.75
+Zone-mean max (h),11.75,9.49,10.95
+Zone-mean spread (h),8.04,4.87,6.2
+Zones with >= 30 events,83.0,76.0,83.0
+Hour-of-day peak/trough ratio,2.08,1.82,1.94
